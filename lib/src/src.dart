@@ -11,6 +11,7 @@ export 'loggers/loggers.dart';
 export 'network/network.dart';
 export 'plugins/plugins.dart';
 export 'routing/routing.dart';
+export 'storage/storage.dart';
 export 'theme/theme.dart';
 export 'typedefs/typedefs.dart';
 export 'utilities/utilities.dart';

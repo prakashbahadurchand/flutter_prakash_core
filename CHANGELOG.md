@@ -1,3 +1,7 @@
+## 1.0.13
+
+* **Secure Storage Abstraction**: Added `SecureStorage` contract, `FpSecureStorage` facade, `FlutterSecureStorageClient`, and `FpStorageKeys` under `src/storage/`. Provides a testable, injectable facade with safe Android KeyStore and iOS keychain defaults. Purely additive; no existing API changed.
+
 ## 1.0.12
 
 * **Enterprise Admin Dashboard Framework**:
