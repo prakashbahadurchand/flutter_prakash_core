@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 extension NullableWidget<T> on T? {
   Widget? nullOr(Widget Function(T) widgetBuilder) {

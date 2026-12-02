@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import '../field.dart';
 
@@ -23,6 +23,8 @@ class ReactiveTextField extends StatefulWidget {
   final FocusNode? focusNode;
   final VoidCallback? onEditingComplete;
   final ValueChanged<String>? onSubmitted;
+  final Widget Function(BuildContext context, String errorText)? errorBuilder;
+  final InputDecoration? decoration;
 
   const ReactiveTextField({
     super.key,
@@ -42,6 +44,8 @@ class ReactiveTextField extends StatefulWidget {
     this.focusNode,
     this.onEditingComplete,
     this.onSubmitted,
+    this.errorBuilder,
+    this.decoration,
   });
 
   @override
@@ -88,6 +92,17 @@ class _ReactiveTextFieldState extends State<ReactiveTextField> {
             : null);
     final effectiveHelper = widget.helperText ?? widget.field.helperText;
 
+    final hasError = widget.field.hasError;
+    final errorMessage = hasError ? widget.field.error : null;
+    final customErrorWidget =
+        (hasError && errorMessage != null && widget.errorBuilder != null)
+        ? widget.errorBuilder!(context, errorMessage)
+        : null;
+
+    final baseDecoration =
+        widget.decoration ??
+        const InputDecoration(border: OutlineInputBorder());
+
     return TextField(
       controller: _controller,
       focusNode: widget.focusNode,
@@ -100,14 +115,14 @@ class _ReactiveTextFieldState extends State<ReactiveTextField> {
       onChanged: widget.onChanged,
       onEditingComplete: widget.onEditingComplete,
       onSubmitted: widget.onSubmitted,
-      decoration: InputDecoration(
-        labelText: effectiveLabel,
-        hintText: effectiveHint,
-        helperText: effectiveHelper,
-        errorText: widget.field.hasError ? widget.field.error : null,
-        prefixIcon: widget.prefixIcon,
-        suffixIcon: widget.suffixIcon,
-        border: const OutlineInputBorder(),
+      decoration: baseDecoration.copyWith(
+        labelText: baseDecoration.labelText ?? effectiveLabel,
+        hintText: baseDecoration.hintText ?? effectiveHint,
+        helperText: baseDecoration.helperText ?? effectiveHelper,
+        errorText: customErrorWidget == null ? errorMessage : null,
+        error: customErrorWidget,
+        prefixIcon: baseDecoration.prefixIcon ?? widget.prefixIcon,
+        suffixIcon: baseDecoration.suffixIcon ?? widget.suffixIcon,
       ),
     );
   }

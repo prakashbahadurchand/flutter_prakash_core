@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import 'package:flutter_prakash_core/src/di/di_manager.dart';
 import 'package:flutter_prakash_core/src/fake_data/fake_data.dart';
 import 'package:flutter_prakash_core/src/utilities/color_utilities.dart';

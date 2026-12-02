@@ -1,3 +1,8 @@
+## 1.0.15
+
+* **Flutter 3.47.9 Compatibility**: Reverted `material_ui` imports back to `package:flutter/material.dart`.
+* **ReactiveTextField**: Added `errorBuilder` and `decoration` parameters for per-field error widget and decoration customization.
+
 ## 1.0.14
 
 * **Material UI Migration**: Migrated all `package:flutter/material.dart` imports across `lib/`, `test/`, and `example/` to `package:material_ui/material_ui.dart`.

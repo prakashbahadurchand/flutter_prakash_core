@@ -2,7 +2,7 @@ import 'dart:io';
 import 'dart:typed_data';
 import 'dart:ui' as ui;
 import 'package:faker/faker.dart' as f;
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 /// A comprehensive, full-featured fake data generator utility (`Fake`) designed for
 /// unit testing, widget testing, mock models, UI placeholders, network simulation,

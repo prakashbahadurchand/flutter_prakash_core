@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 import '../field.dart';
 
 /// An option item for [ReactiveRadioGroup].

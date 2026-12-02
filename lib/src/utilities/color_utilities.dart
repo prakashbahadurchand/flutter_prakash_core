@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 /// Utility class for generating deterministic, harmonious colors and shade variants from text input.
 class FpColorUtils {

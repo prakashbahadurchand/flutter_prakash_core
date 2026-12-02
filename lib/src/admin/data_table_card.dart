@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 /// Enterprise-grade card wrapper for tabular data displays.
 /// Includes built-in live search bar, filter action slots, refresh callback,

@@ -1,5 +1,5 @@
 import 'dart:async';
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 /// Base class for all side-effects emitted by [BaseCubit].
 ///

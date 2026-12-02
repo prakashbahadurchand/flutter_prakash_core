@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 /// Ergonomic UI & theme convenience extensions on [BuildContext].
 extension ContextExtensions on BuildContext {
