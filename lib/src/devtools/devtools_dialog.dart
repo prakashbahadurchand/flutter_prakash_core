@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'devtools_appdata_storage_tabview.dart';
 import 'devtools_custom_options_tabview.dart';
 import 'devtools_graphql_inspector_tabview.dart';

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'admin_types.dart';
 
 /// Standardized enterprise page-level header containing dynamic breadcrumbs,

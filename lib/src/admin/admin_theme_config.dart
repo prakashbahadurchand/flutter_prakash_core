@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Configuration object defining styling, dimensional constraints, and animation
 /// physics for the enterprise Admin Dashboard suite.

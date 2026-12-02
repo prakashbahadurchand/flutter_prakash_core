@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Enum representing the 4 corner positions for [DebugBanner].
 enum DebugBannerPosition { topLeft, topRight, bottomLeft, bottomRight }
@@ -15,7 +15,7 @@ enum AppFlavor { dev, prod }
 ///
 /// ### Example Usage:
 /// ```dart
-/// import 'package:flutter/material.dart';
+/// import 'package:material_ui/material_ui.dart';
 /// import 'package:flutter_prakash_core/fp_core.dart';
 ///
 /// void main() {

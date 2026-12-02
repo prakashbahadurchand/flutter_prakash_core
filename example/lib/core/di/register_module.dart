@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_prakash_ads/flutter_prakash_ads.dart';
 import 'package:flutter_prakash_core/fp_core.dart';
 import 'package:flutter_prakash_core_example/config/config.dart';

@@ -1,3 +1,7 @@
+## 1.0.14
+
+* **Material UI Migration**: Migrated all `package:flutter/material.dart` imports across `lib/`, `test/`, and `example/` to `package:material_ui/material_ui.dart`.
+
 ## 1.0.13
 
 * **Secure Storage Abstraction**: Added `SecureStorage` contract, `FpSecureStorage` facade, `FlutterSecureStorageClient`, and `FpStorageKeys` under `src/storage/`. Provides a testable, injectable facade with safe Android KeyStore and iOS keychain defaults. Purely additive; no existing API changed.

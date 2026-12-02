@@ -1,6 +1,6 @@
 name: flutter_prakash_core
 description: "Enterprise-grade Flutter core package & hybrid plugin framework with Clean Architecture, BLoC state management, reactive forms, DevTools, and monetization."
-version: 1.0.13
+version: 1.0.14
 homepage: https://github.com/prakashbahadurchand/flutter_prakash_core
 repository: https://github.com/prakashbahadurchand/flutter_prakash_core
 issue_tracker: https://github.com/prakashbahadurchand/flutter_prakash_core/issues
@@ -73,6 +73,7 @@ dependencies:
   internet_connection_checker_plus: ^3.1.0
   intl: ^0.20.2
   logger: ^2.7.0
+  material_ui: ^1.12.0
   meta: ^1.18.0
   path_provider: ^2.1.6
   permission_handler: ^13.0.0

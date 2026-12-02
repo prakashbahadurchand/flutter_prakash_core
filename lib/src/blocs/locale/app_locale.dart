@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Supported application locales with display labels, country codes, and RTL metadata.
 enum AppLocale {

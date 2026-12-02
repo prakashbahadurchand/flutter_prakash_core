@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Generic application restart wrapper widget that enables hot app resetting/rebuilding.
 ///

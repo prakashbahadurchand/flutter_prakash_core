@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'admin_theme_config.dart';
 
 /// 12-column responsive layout column definition.
